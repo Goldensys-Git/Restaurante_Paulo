@@ -1,5 +1,10 @@
 *{color: white;}
 
+
+.margin-bot-1{
+    margin-bottom: 10px;
+}
+
 .fundo-cinza{
     background-color: #333333;
 }
