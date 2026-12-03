@@ -81,8 +81,10 @@
     margin-bottom: 25px;
 }
 
-.destaques h3 {
+.destaques h3 ,
+.normal-item h3 {
     text-align: center;
+    text-decoration: underline;
 }
 
 .destaques p, h3 {
@@ -99,13 +101,15 @@
 .normal-item {
     border: 3px solid black;
     border-radius: 3px;
-    height: 400px;
+    height: 470px;
 }
+
+
 
 .destaques-item img,
 .normal-item img{
     width: 100%;
-    height: 40%;
+    height: 45%;
     border-radius: 3px;
 }
 
