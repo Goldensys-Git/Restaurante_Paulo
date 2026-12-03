@@ -45,4 +45,7 @@
 
 .checkout-prosseguir{
     border-radius: 3px;
+    background-color: orange;
+    border: none;
+    margin-bottom: 20px;
 }
