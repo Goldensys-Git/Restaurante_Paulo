@@ -1,5 +1,10 @@
 *{color: white;}
 
+
+.margin-bot-1{
+    margin-bottom: 10px;
+}
+
 .fundo-cinza{
     background-color: #333333;
 }
@@ -10,6 +15,10 @@
 
 .texto-preto *{
     color: black;
+}
+
+.texto-laranja *{
+    color: orange;
 }
 
 .topo{
@@ -77,8 +86,10 @@
     margin-bottom: 25px;
 }
 
-.destaques h3 {
+.destaques h3 ,
+.normal-item h3 {
     text-align: center;
+    text-decoration: underline;
 }
 
 .destaques p, h3 {
@@ -92,12 +103,27 @@
     border-radius: 3px;
 }
 
+.normal-item {
+    border: 3px solid black;
+    border-radius: 3px;
+    height: 470px;
+}
+
+
+
+.destaques-item img,
+.normal-item img{
+    width: 100%;
+    height: 45%;
+    border-radius: 3px;
+}
 
 .destaques-item img{
-    max-width: 100%;
-    height: auto;
-    border-radius: 3px;
     border: 3px solid orange;
+}
+
+.normal-item img {
+    border: 3px solid black;
 }
 
 
