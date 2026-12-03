@@ -12,6 +12,10 @@
     color: black;
 }
 
+.texto-laranja *{
+    color: orange;
+}
+
 .topo{
     padding: 20px; /* margem interna*/
     color: #d1d1d1; /* cor da fonte*/
@@ -92,12 +96,25 @@
     border-radius: 3px;
 }
 
+.normal-item {
+    border: 3px solid black;
+    border-radius: 3px;
+    height: 400px;
+}
+
+.destaques-item img,
+.normal-item img{
+    width: 100%;
+    height: 40%;
+    border-radius: 3px;
+}
 
 .destaques-item img{
-    max-width: 100%;
-    height: auto;
-    border-radius: 3px;
     border: 3px solid orange;
+}
+
+.normal-item img {
+    border: 3px solid black;
 }
 
 
